@@ -1,0 +1,6 @@
+matteo_modelo_compacto/
+matteo_modelo_compacto_gguf/
+*.safetensors
+*.gguf
+build/
+dist/
